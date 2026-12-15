@@ -10,8 +10,17 @@ $pages = [
   'contact' => ['title' => 'درخواست همکاری | داده‌نگر', 'file' => __DIR__ . '/pages/contact.php'],
   'tool' => ['title' => 'بررسی سریع فایل CSV | داده‌نگر', 'file' => __DIR__ . '/pages/tool.php'],
 ];
-$key = $_GET['page'] ?? 'home';
-if (!isset($pages[$key])) { http_response_code(404); $key = 'home'; }
+
+$key = (string)($_GET['page'] ?? 'home');
+if (!isset($pages[$key])) {
+  http_response_code(404);
+  $pageTitle = 'صفحه پیدا نشد | داده‌نگر';
+  require __DIR__ . '/includes/header.php';
+  require __DIR__ . '/pages/404.php';
+  require __DIR__ . '/includes/footer.php';
+  exit;
+}
+
 $pageTitle = $pages[$key]['title'];
 require __DIR__ . '/includes/header.php';
 require $pages[$key]['file'];
