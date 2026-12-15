@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS inquiries (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(120) NOT NULL,
+  contact VARCHAR(190) NOT NULL,
+  topic VARCHAR(120) NOT NULL,
+  message TEXT NOT NULL,
+  created_at DATETIME NOT NULL,
+  INDEX idx_inquiries_created_at (created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
