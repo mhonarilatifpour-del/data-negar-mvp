@@ -1,3 +1,0 @@
-source_file,source_column,target_column,business_meaning,source_data_type,target_data_type,transformation_rule,example_value,approved_by,status
-sales_jan.csv,inv_no,invoice_id,Invoice identifier,text,text,Trim whitespace,INV-2001,Data owner,REVIEW
-sales_jan.csv,qty,quantity,Number of units,integer,integer,Reject negative values,2,Data owner,REVIEW
