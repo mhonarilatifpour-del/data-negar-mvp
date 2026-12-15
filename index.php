@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-session_start();
+require_once __DIR__ . '/includes/session.php';
 
 $pages = [
   'home' => ['title' => 'داده‌نگر | از داده تا تصمیم', 'file' => __DIR__ . '/pages/home.php'],
