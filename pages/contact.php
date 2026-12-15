@@ -1,5 +1,5 @@
 <section class="page-hero"><div class="container narrow"><span class="eyebrow">ارتباط با داده‌نگر</span><h1>مسئله‌تان را برای ما شرح دهید</h1><p class="lead">لازم نیست از ابتدا راه‌حل را بدانید. توضیح دهید چه کاری دشوار، زمان‌بر یا غیرقابل اعتماد شده است.</p></div></section>
-<section class="section"><div class="container form-wrap"><form class="request-form" action="contact-submit.php" method="post">
+<section class="section"><div class="container form-wrap"><?php if (isset($_GET["sent"])): ?><p class="notice">درخواست شما ثبت شد. از همراهی شما سپاسگزاریم.</p><?php endif; ?><form class="request-form" action="contact-submit.php" method="post">
 <input type="hidden" name="csrf" value="<?= e(csrf_token()) ?>">
 <div class="hp-field" aria-hidden="true"><label>وب‌سایت<input name="website" tabindex="-1" autocomplete="off"></label></div>
 <label>نام و نام خانوادگی<input name="name" required maxlength="120" autocomplete="name"></label>
