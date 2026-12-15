@@ -1,4 +1,0 @@
-run_id,table_or_metric,stage,row_count,distinct_key_count,control_total_name,control_total_value,exceptions_count,notes,reviewed_by
-RUN-001,sales_lines,before,6,6,gross_line_amount,995000,0,Synthetic exercise baseline,Example
-RUN-001,payments,before,6,4,payment_amount,995000,0,Synthetic exercise baseline,Example
-RUN-001,joined_lines_payments,after,10,4,gross_line_amount,1760000,0,Expected multiplication in the exercise; investigate before reporting,Example
