@@ -1,0 +1,10 @@
+Options -Indexes
+DirectoryIndex index.php
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(config|database|includes)/ - [F,L,NC]
+  RewriteRule ^(\.git|\.env) - [F,L,NC]
+</IfModule>
+<FilesMatch "^(\.env|\.gitignore)$">
+  Require all denied
+</FilesMatch>
