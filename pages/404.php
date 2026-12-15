@@ -1,0 +1,1 @@
+<section class="page-hero"><div class="container narrow"><span class="eyebrow">خطای ۴۰۴</span><h1>این صفحه پیدا نشد.</h1><p class="lead">ممکن است نشانی تغییر کرده باشد یا صفحه‌ای که دنبالش هستید وجود نداشته باشد.</p><a class="btn btn-primary" href="index.php">بازگشت به صفحه اصلی</a></div></section>
