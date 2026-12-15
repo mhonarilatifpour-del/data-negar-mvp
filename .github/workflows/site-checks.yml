@@ -1,4 +1,4 @@
-name: Site checks
+name: Site checks - current
 
 on:
   push:
@@ -23,7 +23,7 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
       - name: JavaScript syntax check
         run: node --check assets/js/site.js
       - name: Validate paid product exercise data
