@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-session_start();
+require_once __DIR__ . '/../includes/session.php';
 if (empty($_SESSION['dn_admin'])) { header('Location: login.php'); exit; }
 require __DIR__ . '/../includes/functions.php';
 require __DIR__ . '/../config/database.php';
