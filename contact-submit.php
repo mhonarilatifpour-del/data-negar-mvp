@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-session_start();
+require_once __DIR__ . '/includes/session.php';
 require __DIR__ . '/includes/functions.php';
 require __DIR__ . '/config/database.php';
 if ($_SERVER['REQUEST_METHOD'] !== 'POST' || !csrf_valid()) { http_response_code(400); exit('درخواست معتبر نیست. به صفحه قبل بازگردید.'); }
