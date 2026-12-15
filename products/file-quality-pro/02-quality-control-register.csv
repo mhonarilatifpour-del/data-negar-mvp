@@ -1,0 +1,6 @@
+control_id,source_file,field_or_rule,check_method,expected_condition,actual_result,status,evidence_or_note,owner,review_date
+QC-001,example.csv,Required identifier,Count blank values,No blank identifiers,REPLACE,REVIEW,Record actual count and sample rows,Data owner,YYYY-MM-DD
+QC-002,example.csv,Duplicate key,Count duplicate key values,Unique at declared grain,REPLACE,REVIEW,State key columns and duplicate count,Data analyst,YYYY-MM-DD
+QC-003,example.csv,Date range,Min and max date,Within agreed reporting period,REPLACE,REVIEW,Record period and exceptions,Data owner,YYYY-MM-DD
+QC-004,example.csv,Amount unit,Compare source definition,One consistent currency and scale,REPLACE,REVIEW,Document currency and scale,Finance,YYYY-MM-DD
+QC-005,example.csv,Unmatched references,Anti-join against reference list,All exceptions explained,REPLACE,REVIEW,Keep unmatched IDs separately,Data owner,YYYY-MM-DD
